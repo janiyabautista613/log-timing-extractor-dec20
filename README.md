@@ -1,0 +1,3 @@
+[![](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34.svg)](https://make.fun/competitions/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
+[![](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/janiyabautista613/log-timing-extractor-dec20/rank.svg)](https://make.fun/competitions/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
+[![](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/janiyabautista613/log-timing-extractor-dec20/reward.svg)](https://make.fun/competitions/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
